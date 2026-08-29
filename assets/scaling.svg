@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 600" font-family="Menlo, Consolas, monospace">
+<rect width="1160" height="600" fill="#0d1420" rx="14"/>
+<text x="46" y="52" fill="#e7edf5" font-size="21" font-weight="bold">when does data parallelism actually pay?</text>
+<text x="46" y="74" fill="#77839a" font-size="12.5" font-family="Georgia, serif" font-style="italic">the same ring, three regimes: speedup over each regime's own single-worker baseline, on 4 physical cores</text>
+<polyline points="110,389 247,307 384,226 521,144 659,144 796,144 933,144 1070,144" fill="none" stroke="#243044" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="511" y="132" fill="#77839a" font-size="10.5" text-anchor="end">ideal, capped by 4 cores</text>
+<line x1="110" y1="389" x2="1070" y2="389" stroke="#243044" stroke-width="1.2"/>
+<text x="1076" y="393" fill="#77839a" font-size="10">1x</text>
+<polyline points="110,389 247,420 384,420 521,425 796,438 1070,445" fill="none" stroke="#f87171" stroke-width="2.6" stroke-linejoin="round" opacity="0.95"/>
+<circle cx="110" cy="389" r="4.6" fill="#f87171"/>
+<circle cx="247" cy="420" r="4.6" fill="#f87171"/>
+<circle cx="384" cy="420" r="4.6" fill="#f87171"/>
+<circle cx="521" cy="425" r="4.6" fill="#f87171"/>
+<circle cx="796" cy="438" r="4.6" fill="#f87171"/>
+<circle cx="1070" cy="445" r="4.6" fill="#f87171"/>
+<text x="1056" y="471" fill="#f87171" font-size="11" text-anchor="end">shared BLAS: workers add no silicon</text>
+<polyline points="110,389 247,376 384,389 521,395 796,412 1070,424" fill="none" stroke="#fb923c" stroke-width="2.6" stroke-linejoin="round" opacity="0.95"/>
+<circle cx="110" cy="389" r="4.6" fill="#fb923c"/>
+<circle cx="247" cy="376" r="4.6" fill="#fb923c"/>
+<circle cx="384" cy="389" r="4.6" fill="#fb923c"/>
+<circle cx="521" cy="395" r="4.6" fill="#fb923c"/>
+<circle cx="796" cy="412" r="4.6" fill="#fb923c"/>
+<circle cx="1070" cy="424" r="4.6" fill="#fb923c"/>
+<text x="1056" y="410" fill="#fb923c" font-size="11" text-anchor="end">1 core per worker, light compute (batch 512)</text>
+<text x="247" y="364" fill="#fb923c" font-size="11" text-anchor="middle" font-weight="bold">1.16x</text>
+<polyline points="110,389 247,362 384,343 521,357 796,368 1070,388" fill="none" stroke="#4ade80" stroke-width="2.6" stroke-linejoin="round" opacity="0.95"/>
+<circle cx="110" cy="389" r="4.6" fill="#4ade80"/>
+<circle cx="247" cy="362" r="4.6" fill="#4ade80"/>
+<circle cx="384" cy="343" r="4.6" fill="#4ade80"/>
+<circle cx="521" cy="357" r="4.6" fill="#4ade80"/>
+<circle cx="796" cy="368" r="4.6" fill="#4ade80"/>
+<circle cx="1070" cy="388" r="4.6" fill="#4ade80"/>
+<text x="1056" y="374" fill="#4ade80" font-size="11" text-anchor="end">1 core per worker, heavy compute (batch 2048)</text>
+<text x="384" y="331" fill="#4ade80" font-size="11" text-anchor="middle" font-weight="bold">1.56x</text>
+<text x="110" y="494" fill="#e7edf5" font-size="11.5" text-anchor="middle">1</text>
+<text x="247" y="494" fill="#e7edf5" font-size="11.5" text-anchor="middle">2</text>
+<text x="384" y="494" fill="#e7edf5" font-size="11.5" text-anchor="middle">3</text>
+<text x="521" y="494" fill="#e7edf5" font-size="11.5" text-anchor="middle">4</text>
+<text x="796" y="494" fill="#e7edf5" font-size="11.5" text-anchor="middle">6</text>
+<text x="1070" y="494" fill="#e7edf5" font-size="11.5" text-anchor="middle">8</text>
+<text x="110" y="544" fill="#77839a" font-size="10.5" font-family="Georgia, serif" font-style="italic">workers along the x-axis. the ring is identical in all three; only the compute-to-communication ratio changes.</text>
+<text x="110" y="562" fill="#77839a" font-size="10.5" font-family="Georgia, serif" font-style="italic">data parallelism buys nothing unless each worker brings its own silicon AND the gradient is small next to the work that produced it</text>
+</svg>

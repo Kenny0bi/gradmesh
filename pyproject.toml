@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gradmesh"
+version = "0.1.0"
+description = "Data-parallel training with ring all-reduce built from raw TCP sockets: exact-parity proof against single-process training and the measured economics of when it pays"
+authors = [{ name = "Kenny Obidele" }]
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["numpy"]
+
+[tool.setuptools]
+packages = ["gradmesh"]

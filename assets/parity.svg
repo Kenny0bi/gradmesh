@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 460" font-family="Menlo, Consolas, monospace">
+<rect width="1160" height="460" fill="#0d1420" rx="14"/>
+<text x="46" y="52" fill="#e7edf5" font-size="21" font-weight="bold">the parity receipt</text>
+<text x="46" y="74" fill="#77839a" font-size="12.5" font-family="Georgia, serif" font-style="italic">world=4 (four processes, ring-averaged gradients) vs world=1, after 60 identical optimizer steps: every parameter difference, plotted</text>
+<rect x="167" y="130" width="80" height="210.0" fill="#4ade80" opacity="0.85" rx="4"/>
+<text x="207" y="120" fill="#4ade80" font-size="11" text-anchor="middle">173,386</text>
+<text x="207" y="362" fill="#77839a" font-size="10.5" text-anchor="middle">0 to 1e-9</text>
+<rect x="361" y="170" width="80" height="170.0" fill="#4ade80" opacity="0.85" rx="4"/>
+<text x="401" y="160" fill="#4ade80" font-size="11" text-anchor="middle">17,405</text>
+<text x="401" y="362" fill="#77839a" font-size="10.5" text-anchor="middle">1e-9 to 3e-9</text>
+<rect x="555" y="176" width="80" height="164.4" fill="#4ade80" opacity="0.85" rx="4"/>
+<text x="595" y="166" fill="#4ade80" font-size="11" text-anchor="middle">12,626</text>
+<text x="595" y="362" fill="#77839a" font-size="10.5" text-anchor="middle">3e-9 to 1e-8</text>
+<rect x="749" y="258" width="80" height="82.4" fill="#4ade80" opacity="0.85" rx="4"/>
+<text x="789" y="248" fill="#4ade80" font-size="11" text-anchor="middle">113</text>
+<text x="789" y="362" fill="#77839a" font-size="10.5" text-anchor="middle">1e-8 to 3e-8</text>
+<rect x="943" y="340" width="80" height="1.0" fill="#4ade80" opacity="0.85" rx="4"/>
+<text x="983" y="330" fill="#4ade80" font-size="11" text-anchor="middle">0</text>
+<text x="983" y="362" fill="#77839a" font-size="10.5" text-anchor="middle">3e-8 to 1e-7</text>
+<text x="110" y="400" fill="#e7edf5" font-size="12.5">203,530 parameters · max |diff| = 2.98e-08 · 138,412 exactly zero · all 4 workers bitwise-identical to each other</text>
+<text x="110" y="422" fill="#77839a" font-size="10.5" font-family="Georgia, serif" font-style="italic">the residue is float32 reduction order, nothing else: distributed training that is provably the same computation</text>
+</svg>

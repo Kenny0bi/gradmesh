@@ -1,0 +1,44 @@
+{
+ "1": {
+  "wall_s": 5.207,
+  "examples_per_s": 15731.3,
+  "comm_s_mean": 0.0,
+  "comp_s_mean": 5.079,
+  "speedup_vs_1": 1.0
+ },
+ "2": {
+  "wall_s": 3.938,
+  "examples_per_s": 20803.4,
+  "comm_s_mean": 0.48,
+  "comp_s_mean": 3.24,
+  "speedup_vs_1": 1.322
+ },
+ "3": {
+  "wall_s": 3.328,
+  "examples_per_s": 24615.1,
+  "comm_s_mean": 0.693,
+  "comp_s_mean": 2.389,
+  "speedup_vs_1": 1.565
+ },
+ "4": {
+  "wall_s": 3.743,
+  "examples_per_s": 21888.9,
+  "comm_s_mean": 0.918,
+  "comp_s_mean": 2.506,
+  "speedup_vs_1": 1.391
+ },
+ "6": {
+  "wall_s": 4.151,
+  "examples_per_s": 19733.9,
+  "comm_s_mean": 1.276,
+  "comp_s_mean": 2.495,
+  "speedup_vs_1": 1.254
+ },
+ "8": {
+  "wall_s": 5.171,
+  "examples_per_s": 15841.2,
+  "comm_s_mean": 1.805,
+  "comp_s_mean": 2.933,
+  "speedup_vs_1": 1.007
+ }
+}

@@ -1,0 +1,7 @@
+world=1: 20,542 ex/s | wall 1.00s | comm 0.00s | comp 0.87s
+world=2: 12,535 ex/s | wall 1.63s | comm 0.46s | comp 0.96s
+world=3: 12,644 ex/s | wall 1.62s | comm 0.67s | comp 0.70s
+world=4: 11,316 ex/s | wall 1.81s | comm 0.91s | comp 0.61s
+world=6: 8,093 ex/s | wall 2.53s | comm 1.21s | comp 0.96s
+world=8: 6,384 ex/s | wall 3.21s | comm 1.74s | comp 1.08s
+scaling benchmark complete

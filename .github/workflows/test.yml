@@ -1,0 +1,18 @@
+name: distributed collectives
+
+on: [push, pull_request]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install numpy
+        run: pip install numpy
+      - name: Ring collectives (real processes, real TCP, exact sums)
+        run: python tests/test_ring.py
+      - name: Training parity (world=4 vs world=1)
+        run: python tests/test_parity.py

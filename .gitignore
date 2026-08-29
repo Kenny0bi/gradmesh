@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+assets/*.png
+media/
+.DS_Store
+nohup.out

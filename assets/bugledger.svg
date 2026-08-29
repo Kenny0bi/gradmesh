@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 470" font-family="Menlo, Consolas, monospace">
+<rect width="1160" height="470" fill="#0d1420" rx="14"/>
+<text x="46" y="52" fill="#e7edf5" font-size="21" font-weight="bold">the three bugs that taught the course</text>
+<text x="46" y="74" fill="#77839a" font-size="12.5" font-family="Georgia, serif" font-style="italic">every one appeared in a five-line collective; every one has bitten a real cluster somewhere</text>
+<rect x="70" y="110" width="330" height="280" rx="12" fill="#131c2c" stroke="#f87171" stroke-width="1.6"/>
+<text x="90" y="146" fill="#f87171" font-size="14.5" font-weight="bold">the mutual sendall</text>
+<line x1="130" y1="195" x2="215" y2="195" stroke="#f87171" stroke-width="4" marker-end="none"/>
+<line x1="340" y1="195" x2="255" y2="195" stroke="#f87171" stroke-width="4"/>
+<text x="235" y="200" fill="#f87171" font-size="17" text-anchor="middle">&#10006;</text>
+<text x="90" y="250" fill="#e7edf5" font-size="11.5">every worker sends, nobody receives;</text>
+<text x="90" y="272" fill="#e7edf5" font-size="11.5">kernel buffers fill, the ring freezes.</text>
+<text x="90" y="294" fill="#e7edf5" font-size="11.5">fix: send on a thread, recv in the loop</text>
+<rect x="430" y="110" width="330" height="280" rx="12" fill="#131c2c" stroke="#a78bfa" stroke-width="1.6"/>
+<text x="450" y="146" fill="#a78bfa" font-size="14.5" font-weight="bold">the socket that called itself</text>
+<circle cx="550" cy="195" r="14" fill="none" stroke="#a78bfa" stroke-width="3"/>
+<path d="M564,195 C640,143 640,247 564,201" fill="none" stroke="#a78bfa" stroke-width="2.5" stroke-dasharray="4 4"/>
+<text x="648" y="199" fill="#a78bfa" font-size="11">to itself</text>
+<text x="450" y="250" fill="#e7edf5" font-size="11.5">connect() to an unbound ephemeral port:</text>
+<text x="450" y="272" fill="#e7edf5" font-size="11.5">the kernel picked OUR port as source,</text>
+<text x="450" y="294" fill="#e7edf5" font-size="11.5">and TCP happily connected us to us.</text>
+<text x="450" y="316" fill="#e7edf5" font-size="11.5">fix: getsockname != getpeername, retry</text>
+<rect x="790" y="110" width="330" height="280" rx="12" fill="#131c2c" stroke="#22d3ee" stroke-width="1.6"/>
+<text x="810" y="146" fill="#22d3ee" font-size="14.5" font-weight="bold">the sum that would not repeat</text>
+<text x="860" y="195" fill="#e7edf5" font-size="13">(a+b)+c</text>
+<text x="980" y="195" fill="#e7edf5" font-size="13">a+(b+c)</text>
+<text x="950" y="197" fill="#22d3ee" font-size="12" text-anchor="middle">&#8800;</text>
+<text x="920" y="221" fill="#22d3ee" font-size="10.5">by 0.0000005</text>
+<text x="810" y="250" fill="#e7edf5" font-size="11.5">ring order != reference order;</text>
+<text x="810" y="272" fill="#e7edf5" font-size="11.5">float32 addition is not associative:</text>
+<text x="810" y="294" fill="#e7edf5" font-size="11.5">~1e-7 noise on near-zero elements.</text>
+<text x="810" y="316" fill="#e7edf5" font-size="11.5">fix: tolerance, not denial (DDP's too)</text>
+<text x="70" y="436" fill="#77839a" font-size="10.5" font-family="Georgia, serif" font-style="italic">diagnosed with stage logs, stack dumps, and a thread-only control experiment; the full forensics are in the README</text>
+</svg>
