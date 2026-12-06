@@ -61,14 +61,14 @@ class RingDance(Scene):
                 sq.move_to(c.get_center() +
                            R_CHUNK * np.array([np.cos(ang), np.sin(ang), 0]))
                 chunk_mobs[(i, k)] = sq
-        note = Text("4 workers, each holding its own gradient cut into 4 chunks",
-                    font=MONO, font_size=15, color=FAINT).to_edge(DOWN, buff=0.5)
+        note = Text("4 workers, each holding its own\ngradient cut into 4 chunks",
+                    font=MONO, font_size=15, color=FAINT).shift(RIGHT * 3.55 + UP * 2.4)
         self.play(FadeIn(workers), FadeIn(VGroup(*chunk_mobs.values())),
                   FadeIn(note), run_time=1.4)
 
         # phase 1: reduce-scatter
-        p1 = Text("phase 1: reduce-scatter: send a chunk, ADD the arrival",
-                  font=MONO, font_size=16, color=COPPER).to_edge(DOWN, buff=0.5)
+        p1 = Text("phase 1: reduce-scatter:\nsend a chunk, ADD the arrival",
+                  font=MONO, font_size=16, color=COPPER).shift(RIGHT * 3.55 + UP * 2.4)
         self.play(FadeIn(p1), FadeOut(note), run_time=0.7)
         for step in range(3):
             moves = []
@@ -91,13 +91,13 @@ class RingDance(Scene):
                 brightens.append(resident.animate.set_fill(opacity=min(1.0, 0.35 + 0.22 * (step + 1))))
                 chunk_mobs[(i, k)] = None
             self.play(*[b for b in brightens if b], run_time=0.5)
-        own = Text("each worker now owns ONE fully-summed chunk",
-                   font=MONO, font_size=15, color=INK).shift(RIGHT * 3.55 + UP * 1.5)
+        own = Text("each worker now owns\nONE fully-summed chunk",
+                   font=MONO, font_size=15, color=INK).shift(RIGHT * 3.55 + UP * 1.45)
         self.play(FadeIn(own), run_time=0.8)
         self.wait(0.5)
 
         # phase 2: all-gather (schematic: bright chunks circulate)
-        p2 = Text("phase 2: all-gather —\nthe finished chunks circulate", font=MONO,
+        p2 = Text("phase 2: all-gather:\nthe finished chunks circulate", font=MONO,
                   font_size=15, color=CYAN).shift(RIGHT * 3.55 + UP * 0.65)
         self.play(FadeIn(p2), run_time=0.6)
         ring_glow = Circle(radius=R_RING, color=CYAN, stroke_width=3,

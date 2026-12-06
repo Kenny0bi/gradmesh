@@ -54,7 +54,8 @@ README:
    difference left was the port number. The library now rejects any
    connection where `getsockname() == getpeername()` and retries.
 3. **The sum that would not repeat.** At world=3 and 100K elements, 67
-   values disagreed with the reference by at most 4.8e-7. Not a bug: the
+   values missed the reference by more than a relative tolerance of 1e-5
+   (21,063 differ in their last bits, none by more than 4.8e-7). Not a bug: the
    ring adds in a different order, float32 addition is not associative,
    and the test now says so in a comment instead of demanding the
    impossible. PyTorch's DDP documentation makes the same disclaimer for
@@ -74,8 +75,9 @@ After 60 optimizer steps: all four workers hold **bitwise-identical**
 parameters (that is the all-reduce doing its job: identical inputs in,
 identical outputs everywhere), and the distributed model matches the
 single-process model to a max difference of **2.98e-08** across all 203,530
-parameters, with 138,412 of them exactly equal. The residue is float32
-reduction order and nothing else.
+parameters, with 140,635 of them exactly equal on NumPy 2.2.6 (the exact
+count moves with the NumPy/BLAS build; an earlier build gave 138,412). The
+residue is float32 reduction order and nothing else.
 
 ## When it pays
 
